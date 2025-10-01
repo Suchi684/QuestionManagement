@@ -1,0 +1,22 @@
+# Compiled class files
+*.class
+
+# Maven target directory
+/target/
+
+# Logs
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Mac OS system files
+.DS_Store
+
+# Application config (if you don’t want to share secrets)
+application.properties
+application.yml
